@@ -1,12 +1,10 @@
-# Table of content
-# Learn more at https://jupyterbook.org/customize/toc.html
-#
-- file: intro
+format: jb-book
+root: intro
+options:
+  caption: "课程目录"
   numbered: true
-
-- part: 课程目录
-  chapters:
-    - file: task1
-    - file: task2
-    - file: task3
-    - file: task4
+chapters:
+- file: task1
+- file: task2
+- file: task3
+- file: task4
